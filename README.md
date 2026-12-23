@@ -14,7 +14,7 @@
 
 ![Vue d’ensemble du parc](vue-ensemble.png)
 
-## 💡 Le projet en bref
+## 💡 Le projet 
 
 Une panne non prévue arrête la production. Cette application analyse les mesures des capteurs et estime la probabilité de défaillance d’une machine, pour intervenir avant l’arrêt.
 
