@@ -70,11 +70,6 @@ streamlit run app.py
 
 Les comptes de démonstration sont définis dans `app.py` (dictionnaire `USERS`). Ils ne conviennent pas à un usage réel.
 
-## 🔭 Pistes d’amélioration
-
-- Publier les métriques du modèle sur un jeu de test (rappel, précision, F1)
-- Sortir les mots de passe du code
-- Brancher des données de capteurs en temps réel
 
 ---
 
